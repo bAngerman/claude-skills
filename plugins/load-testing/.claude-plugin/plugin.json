@@ -1,0 +1,11 @@
+{
+  "name": "load-testing",
+  "displayName": "Load Testing",
+  "version": "1.0.0",
+  "description": "k6 probes (paced p50/p95 per page, compared run to run) and load tests for any environment, from a static per-environment page list",
+  "author": {
+    "name": "Brendan Angerman",
+    "url": "https://bdangerman.ca"
+  },
+  "homepage": "https://github.com/bAngerman/claude-skills"
+}

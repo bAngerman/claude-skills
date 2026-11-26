@@ -1,0 +1,9 @@
+metric_name,timestamp,metric_value,check,error,error_code,expected_response,group,method,name,proto,scenario,service,status,subproto,tls_version,url,extra_tags,metadata
+http_req_waiting,1000,100.000000,,,,true,,GET,https://h/orders/1,HTTP/2.0,s,,200,,tls1.3,https://h/orders/1,acct=admin&kind=page&phase=sample&page=/orders/:id,
+http_req_waiting,1001,300.000000,,,,true,,GET,https://h/orders/2,HTTP/2.0,s,,200,,tls1.3,https://h/orders/2,acct=admin&kind=page&phase=sample&page=/orders/:id,
+http_req_duration,1001,999.000000,,,,true,,GET,https://h/orders/2,HTTP/2.0,s,,200,,tls1.3,https://h/orders/2,acct=admin&kind=page&phase=sample&page=/orders/:id,
+http_req_waiting,1002,700.000000,,,,true,,GET,https://h/admin/login,HTTP/2.0,s,,200,,tls1.3,https://h/admin/login,acct=admin&phase=login,
+http_req_waiting,1003,400.000000,,,,false,,GET,https://h/zz-latency-probe-404,HTTP/2.0,s,,404,,tls1.3,https://h/zz-latency-probe-404,acct=none&kind=notfound&phase=sample,
+http_req_waiting,1004,50.000000,,,,true,,GET,https://h/build/assets/app.css,HTTP/2.0,s,,200,,tls1.3,https://h/build/assets/app.css,acct=none&kind=static&phase=sample,
+http_req_waiting,1005,20.000000,,,,true,,GET,https://h/reports,HTTP/2.0,s,,302,,tls1.3,https://h/reports,acct=admin&kind=page&phase=sample,
+http_req_waiting,1006,900.000000,,,,true,,GET,https://h/,HTTP/2.0,s,,200,,tls1.3,https://h/,phase=setup,

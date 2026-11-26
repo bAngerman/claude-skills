@@ -1,0 +1,17 @@
+{
+  "name": "bangerman",
+  "owner": {
+    "name": "Brendan Angerman",
+    "url": "https://bdangerman.ca"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for Laravel work: performance probes and load testing"
+  },
+  "plugins": [
+    {
+      "name": "load-testing",
+      "source": "./plugins/load-testing",
+      "description": "k6 probes (paced p50/p95 per page, compared run to run) and load tests for any environment, from a static per-environment page list"
+    }
+  ]
+}
