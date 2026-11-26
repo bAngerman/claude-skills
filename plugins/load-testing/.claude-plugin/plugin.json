@@ -7,5 +7,7 @@
     "name": "Brendan Angerman",
     "url": "https://bdangerman.ca"
   },
-  "homepage": "https://github.com/bAngerman/claude-skills"
+  "homepage": "https://github.com/bAngerman/claude-skills",
+  "repository": "https://github.com/bAngerman/claude-skills",
+  "license": "MIT"
 }

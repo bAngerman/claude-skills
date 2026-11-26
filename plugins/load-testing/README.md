@@ -3,6 +3,20 @@
 k6-based performance testing for a Laravel project and any of its environments
 (local, staging, production).
 
+## Install
+
+```
+/plugin install load-testing --marketplace bAngerman/claude-skills
+```
+
+That works in one step on Claude Code 2.1.275 or later. On older versions, add the
+marketplace first:
+
+```
+/plugin marketplace add bAngerman/claude-skills
+/plugin install load-testing@bangerman
+```
+
 | Command | What it answers |
 |---|---|
 | `/load-testing:routes <env>` | Which pages and accounts to use on that environment. Saves a static, verified list. The only command that writes it. |
