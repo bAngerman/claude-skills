@@ -81,14 +81,14 @@ in results. In a git worktree without its own `.env`, the main checkout's is use
     "loadusers": {
       "password_env": "LOADTEST_PRODUCTION_LOADUSERS_PASSWORD",
       "members": [
-        { "email": "load+1@example.com", "pages": ["/app/orders/250032"] },
-        { "email": "load+2@example.com", "pages": ["/app/orders/250040"] }
+        { "email": "load+1@example.com", "pages": ["/app/orders/101"] },
+        { "email": "load+2@example.com", "pages": ["/app/orders/102"] }
       ]
     }
   },
   "pages": [
     { "path": "/admin", "account": "admin" },
-    { "path": "/admin/orders/250032", "account": "admin" },
+    { "path": "/admin/orders/101", "account": "admin" },
     { "path": "/app/orders", "account": "loadusers" },
     { "path": "/", "account": null }
   ],
