@@ -1,5 +1,8 @@
 # Claude Code plugins
 
+[![License: MIT](https://img.shields.io/github/license/bAngerman/claude-skills)](LICENSE)
+[![Claude Code plugin marketplace](https://img.shields.io/badge/Claude%20Code-plugin%20marketplace-D97757)](https://code.claude.com/docs/en/plugin-marketplaces)
+
 A small [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces) for Laravel work.
 
 ```
